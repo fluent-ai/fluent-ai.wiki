@@ -7,3 +7,5 @@ Changes to the dev branch trigger [check.yml](https://github.com/fluent-ai/fluen
 Changes to the main branch trigger [deploy.yml](https://github.com/fluent-ai/fluent-ai/blob/development/.github/workflows/deploy.yml), which calculates a hash,  skipping the build process if there are no changes. 
 Staging or a fresh build are then copied to the build folder on the server and the build script (build.sh) is run via ssh on the server. 
 
+
+
