@@ -1,7 +1,9 @@
 Welcome to the fluent-ai wiki!
 
 
-## Build Pipeline
+## Development 
+
+
 
 fluentAI runs on a small netCup VPS. 
 When changes are pushed to development or main, a [git workflow action](https://github.com/fluent-ai/fluent-ai/tree/development/.github/workflows) builds the project with ```nx build fluent``` and copies the build over to the server via ssh
